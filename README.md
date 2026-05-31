@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # REST API Manajemen Produk - Express.js
 
 Ini adalah REST API sederhana untuk manajemen produk menggunakan Express.js dan SQLite.
@@ -121,3 +122,4 @@ CREATE TABLE products (
 - **Port 8080 sudah digunakan?** Ubah `PORT` di `server.js`
 - **Database error?** Hapus file `products.db` dan jalankan ulang server
 - **Module not found?** Jalankan `npm install` terlebih dahulu
+
