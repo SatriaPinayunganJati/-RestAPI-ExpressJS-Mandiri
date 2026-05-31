@@ -1,0 +1,68 @@
+// File ini berisi contoh request untuk testing dengan curl atau Postman
+
+// ============ GET ALL PRODUCTS ============
+GET http://localhost:3000/api/products
+
+
+// ============ GET PRODUCT BY ID ============
+GET http://localhost:3000/api/products/1
+
+
+// ============ POST - CREATE NEW PRODUCT ============
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Nasi Goreng",
+  "price": 25000,
+  "stock": 50,
+  "category": "Makanan"
+}
+
+
+// ============ POST - CREATE ANOTHER PRODUCT ============
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Es Teh Manis",
+  "price": 5000,
+  "stock": 100,
+  "category": "Minuman"
+}
+
+
+// ============ POST - CREATE STATIONERY PRODUCT ============
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Buku Tulis",
+  "price": 10000,
+  "stock": 75,
+  "category": "Alat Tulis"
+}
+
+
+// ============ PUT - UPDATE PRODUCT ============
+PUT http://localhost:3000/api/products/1
+Content-Type: application/json
+
+{
+  "price": 30000,
+  "stock": 45
+}
+
+
+// ============ PUT - UPDATE PRODUCT NAME & CATEGORY ============
+PUT http://localhost:3000/api/products/2
+Content-Type: application/json
+
+{
+  "name": "Es Cendol",
+  "category": "Minuman"
+}
+
+
+// ============ DELETE PRODUCT ============
+DELETE http://localhost:3000/api/products/1
